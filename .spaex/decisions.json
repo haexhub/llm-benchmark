@@ -75,22 +75,6 @@
           "text": "- Add or update tests with behavior changes. Test observable behavior and\n  important failure modes, not private implementation details. A test is\n  useful only when it can fail for a real regression."
         }
       ]
-    },
-    {
-      "kind": "duplicate",
-      "summary": "Both passages state that regenerating the git-ignored graphify-out/ cache is not authoring a change and may run in the primary checkout.",
-      "passages": [
-        {
-          "scoped_id": "com.github.haexmas.atoms.general-coding/general-coding",
-          "text_hash": "0421d29a66af9b4bd036d22f6f6ce8bb307c0ee27e11ca3ea4090826cf90b9fe",
-          "text": "- Regenerating git-ignored tool output or caches (for example a code-graph\n  index such as `graphify-out/`) is not authoring a change. It may run in any\n  checkout, including the primary one."
-        },
-        {
-          "scoped_id": "com.github.haexmas.atoms.graphify-first-authoring/graphify-first-authoring",
-          "text_hash": "79b609889144ee4c93f9161437535d13bf7022ce43fb3e575bff9f4ad6237c00",
-          "text": "   - Where the project requires authoring in a linked worktree, the worktree you author in is a linked worktree and takes the snapshot path. The tracked-branch bootstrap and refresh below apply to a checkout on a tracked branch, typically the primary one. Their only write is the git-ignored `graphify-out/` cache, which is generated output: it is not part of any change and not an instruction artifact."
-        }
-      ]
     }
   ],
   "decisions": {}
